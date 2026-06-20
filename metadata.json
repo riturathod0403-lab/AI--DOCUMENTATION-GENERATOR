@@ -1,0 +1,6 @@
+{
+  "name": "AI Documentation Generator",
+  "description": "An AI-enhanced documentation toolkit that analyzes Python, Java, C++, and other source files to automatically generate READMEs, API docs, inline code comments, documentation quality scores, and support interactive codebase chat.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
